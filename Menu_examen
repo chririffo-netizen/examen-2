@@ -1,0 +1,32 @@
+def menu():
+    print(***
+========== MENÚ PRINCIPAL ==========
+1. Cupos por género
+2. Búsqueda de películas por rango de precio
+3. Actualizar precio de películas
+4. Agregar películas
+5. Eliminar películas
+6. Salir
+=====================================
+***)
+def opcioneseleccion():
+    while True:
+        try: 
+            opcion =int(input("ingrese la opcion de menu:\n "))
+            if opcion <=0 or opcion >6:
+                print("debe seleccionar una opcion valida") 
+                menu()
+            else:
+                return opcion
+        except ValueError:
+            print("debe seleccionar una opcion valida")
+            menu()            
+def buscar(genero):
+    for k in peliculas:
+            if genero == peliculas [k][1]:
+                print(f"el codigo de la peliculas es (k) ")
+                print("hay",cartelera [k][1],"cupos")
+
+def agregar(peliculas)
+    
+
